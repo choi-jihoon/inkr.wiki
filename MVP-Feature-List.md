@@ -1,4 +1,4 @@
-# MVP List
+# MVPs
 
 ## 1. New Account creation, log in, log out
 * Users can create an account
