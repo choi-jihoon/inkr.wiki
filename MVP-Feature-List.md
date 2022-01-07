@@ -10,9 +10,10 @@
 ## 2. Images
 * User can get/view all images that have been posted on the app
   * Each image from the main view links to the corresponding artist's portfolio page
-* User can create/post a new image with tags
-* User can update/edit an image's tags from their own Portfolio page
-* User can delete an image from their own Portfolio page
+* User with role of 'artist' can:
+  * create/post a new image with tags
+  * update/edit an image's tags from their own Portfolio page
+  * delete an image from their own Portfolio page
 * User can "favorite" an image which will populate in their Favorites tab
 * Images have a Favorited counter that keeps track of how many users have favorited the image
 
@@ -24,6 +25,7 @@
 
 ## 4. Profile
 * User can edit the information in their profile
+* User can edit their Role from their profile (artist / consumer, default value is consumer)
 
 ## 5. Search
 * User can search for images by tags, or artist by specialty/location
