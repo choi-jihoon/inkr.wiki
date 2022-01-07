@@ -3,9 +3,9 @@
 ## 1. New Account creation, log in, log out
 * Users can create an account
 * Users can log in and log out
-* Make certain features only usable to logged in users
 * Logged in users are redirected to the user home page which displays posted images
 * Logged out users are redirected to home page
+  * Users that are not logged in will only have access to the Login / Signup features
 
 ## 2. Images
 * User can get/view all images that have been posted on the app
