@@ -1,0 +1,31 @@
+# MVP List
+
+## 1. New Account creation, log in, log out
+* Users can create an account
+* Users can log in and log out
+* Make certain features only usable to logged in users
+* Logged in users are redirected to the user home page which displays posted images
+* Logged out users are redirected to home page
+
+## 2. Images
+* User can get/view all images that have been posted on the app
+  * Each image from the main view links to the corresponding artist's portfolio page
+* User can create/post a new image with tags
+* User can update/edit an image's tags from their own Portfolio page
+* User can delete an image from their own Portfolio page
+* User can "favorite" an image which will populate in their Favorites tab
+* Images have a Favorited counter that keeps track of how many users have favorited the image
+
+## 3. Reviews
+* User can get/view all reviews for an artist, shown on their portfolio
+* User can create/post a new review for an artist with text and a rating
+* User can update/edit a review they've created
+* User can delete a review they've created
+
+## 4. Profile
+* User can edit the information in their profile
+
+## 5. Search
+* User can search for images by tags, or artist by specialty/location
+
+
