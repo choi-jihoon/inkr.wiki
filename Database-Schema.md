@@ -41,6 +41,7 @@
 | artistId      | integer       | not null  |
 | reviewText    | text          | not null  |
 | rating        | integer(1,5)  | not null  |
+| reviewImageUrl| string        |           |
 | createdAt	| timestamp     | not null  |
 | updatedAt	| timestamp     | not null  |
 
