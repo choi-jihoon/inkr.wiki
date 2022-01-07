@@ -7,6 +7,6 @@ This application is based off of [Flickr](https://www.flickr.com/).
 ## [MVP Feature List](https://github.com/choi-jihoon/inkr/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product (MVP)
 
-## Database Schema
+## [Database Schema](https://github.com/choi-jihoon/inkr/wiki/Database-Schema)
 Schema of the PostgreSQL database
 
