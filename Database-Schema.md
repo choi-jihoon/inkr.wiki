@@ -52,10 +52,12 @@
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
-| userId        | integer       | not null  | 
-| profilePic    | string        | not null, defaultValue = 'anon-image' |
+| userId        | integer       | not null  |
+| fullName      | string        |           |
+| profilePic    | string        | defaultValue = 'anon-image' |
 | location      | string        | not null  |
-| rating        | integer(1,5)  | not null  |
+| contact       | string        |           |
+| description   | text          |           |
 | specialties   | array         | not null, defaultValue = [] |
 | createdAt	| timestamp     | not null  |
 | updatedAt	| timestamp     | not null  |
