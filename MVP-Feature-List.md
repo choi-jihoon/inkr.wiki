@@ -27,6 +27,8 @@
 * User can edit the information in their profile
 * User can edit their Role from their profile (artist / consumer, default value is consumer)
 
+# Bonus
+
 ## 5. Search
 * User can search for images by tags, or artist by specialty/location
 
