@@ -17,7 +17,7 @@
 * User can "favorite" an image which will populate in their Favorites tab
 * Images have a Favorited counter that keeps track of how many users have favorited the image
 
-## 3. Profile
+## 3. Profiles
 * User can edit the information in their profile
 
 ## 4. Reviews
