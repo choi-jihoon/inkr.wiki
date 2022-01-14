@@ -10,26 +10,34 @@
 ## 2. Images
 * User can get/view all images that have been posted on the app
   * Each image from the main view links to the corresponding artist's portfolio page
-* User with role of 'artist' can:
+* User can:
   * create/post a new image with tags
   * update/edit an image's tags from their own Portfolio page
   * delete an image from their own Portfolio page
 * User can "favorite" an image which will populate in their Favorites tab
 * Images have a Favorited counter that keeps track of how many users have favorited the image
 
-## 3. Reviews
+## 3. Profile
+* User can edit the information in their profile
+
+## 4. Reviews
 * User can get/view all reviews for an artist, shown on their portfolio
 * User can create/post a new review for an artist with text and a rating
-* User can update/edit a review they've created
 * User can delete a review they've created
 
-## 4. Profile
-* User can edit the information in their profile
-* User can edit their Role from their profile (artist / consumer, default value is consumer)
+## 5. Search
+* User can search for images by tags
+* User can search for artist by location/specialties
+
 
 # Bonus
 
-## 5. Search
-* User can search for images by tags, or artist by specialty/location
-
-
+## 6. Roles
+* User can edit their Role from their profile (artist / consumer, default value is consumer)
+* User with role of 'artist' can:
+  * create/post a new image with tags
+  * update/edit tags of an image they own
+  * delete an image they own
+* Users with role of 'consumer' are limited to:
+  * create/post reviews
+  * delete reviews
